@@ -403,7 +403,7 @@ private fun NavBar(tab: Int, onTab: (Int) -> Unit) {
     val items = listOf(
         Triple("Home", Icons.Rounded.Home, 0),
         Triple("Now Playing", Icons.Rounded.PlayCircle, 1),
-        Triple("Lyrics", LyricsIcon, 2)
+        Triple("Lyrics", Icons.Rounded.LyricsIcon, 2)
     )
     Row(
         Modifier.fillMaxWidth().background(Color.Black.copy(0.30f)).navigationBarsPadding().padding(top = 8.dp, bottom = 6.dp)
